@@ -14,3 +14,5 @@
     * `wordpress-back-install` ne contenant que les installations de packages
     * `wordpress-back-conf` ne contenant que les manipulations de fichiers de conf
 Et faites dépendre `wordpress-back-conf` de `wordpress-back-install`
+
+* Modifier tous les templates pour inclure la mention [managé par Ansible](http://docs.ansible.com/ansible/intro_configuration.html#ansible-managed)

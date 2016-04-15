@@ -11,6 +11,8 @@ cd ansible-training
 inventory=./inventories/hosts_<votre numero d'équipe>
 ```
 
+* éditer le fichier ssh.cfg pour changer le user de connexion au bastion et le chemin vers votre clé privé
+
 * lancer :
 ```
 ansible -m ping all

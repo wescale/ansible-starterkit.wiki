@@ -13,3 +13,9 @@ Et regarder les fichiers dans `vagrant-examples`
 * [Packer Documentation](https://www.packer.io/docs)
 * [Packer Provisionner Ansible local](https://www.packer.io/docs/provisioners/ansible-local.html)
 * [Packer Provisionner Ansible remote](https://www.packer.io/docs/provisioners/ansible.html)
+
+# Terraform
+
+* [Terraform home](https://www.terraform.io/)
+* [Terraform Documentation](https://www.terraform.io/docs/index.html)
+* [Terraform outputs](https://www.terraform.io/intro/getting-started/outputs.html)

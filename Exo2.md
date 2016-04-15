@@ -9,3 +9,8 @@
 * créer un role avec `ansible-galaxy init wordpress-front` et ranger toute la partie front du playbook `exo2.yml` au bon endroit dedans. Modifier `exo2.yml` pour s'appuyer sur ce rôle.
 
 * Répéter l'opération pour créer un rôle `wordpress-back`
+
+* Découper le rôle `wordpress-back` en 2 rôles :
+    * `wordpress-back-install` ne contenant que les installations de packages
+    * `wordpress-back-conf` ne contenant que les manipulations de fichiers de conf
+Et faites dépendre `wordpress-back-conf` de `wordpress-back-install`
